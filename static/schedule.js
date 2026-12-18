@@ -8,3 +8,7 @@ function schedule(rows, day, hall) {
     )
     .sort((a, b) => a.day.localeCompare(b.day) || a.start - b.start);
 }
+
+function schedulePage(rows, day, hall) {
+  return controls() + listing(schedule(rows, day, hall));
+}

@@ -104,10 +104,12 @@ function render() {
  <div class="dates">${icon("calendar-days")}${range || "Даты уточняются"}</div></div>`;
   let content = "";
   if (page === "home") {
-    content = `<div class="toolbar"><div class="days">${days.map((d) => btn("day:" + d, date(d) + " <small>" + date(d, true).split(",")[0] + "</small>", day === d ? "chosen" : "")).join("")}</div>
+    window.controls = function () {
+      return `<div class="toolbar"><div class="days">${days.map((d) => btn("day:" + d, date(d) + " <small>" + date(d, true).split(",")[0] + "</small>", day === d ? "chosen" : "")).join("")}</div>
  <div class="controls"><div class="filter">${icon("map-pin")}<select id="hall" aria-label="Площадка"><option value="0">Все площадки</option>${options(data.halls, hall)}</select>${icon("chevron-down")}</div>
  <div class="toggle">${btn("list", icon("list"), !grid ? "selected" : "", "Список")}${btn("grid", icon("layout-grid"), grid ? "selected" : "", "Сетка")}</div></div></div>`;
-    content += listing(schedule(data.shows, day, hall));
+    };
+    content = schedulePage(data.shows, day, hall);
   } else if (page === "tickets")
     content = listing(
       schedule(data.shows).filter((s) => s.mine),

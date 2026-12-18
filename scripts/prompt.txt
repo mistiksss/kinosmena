@@ -1,0 +1,1 @@
+Use the festival skill. Implement the demo data loader, conflict detection and reporting of unscheduled screenings, and the schedule page with date and venue filters for the film festival. Follow the skill's exact function contracts and output all three fenced code blocks. Do not use the shell or access any files other than the skill.
