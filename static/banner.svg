@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220">
+<defs>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.85" fill="#723013" opacity=".3"/></pattern>
+<path id="wave" d="M-25 342 C170 255 214 -34 418 102 S635 8 790 -85"/>
+<g id="holes" fill="black"><rect x="-3" y="-38" width="6" height="8" rx="1"/><rect x="-3" y="30" width="6" height="8" rx="1"/></g>
+<mask id="strip"><use href="#wave" fill="none" stroke="white" stroke-width="85"/>
+<use href="#wave" fill="none" stroke="black" stroke-width="51" stroke-dasharray="66 6"/>
+<use href="#holes" transform="translate(-14.0 336.8) rotate(-26.5)"/>
+<use href="#holes" transform="translate(-3.4 331.2) rotate(-28.8)"/>
+<use href="#holes" transform="translate(6.9 325.3) rotate(-31.1)"/>
+<use href="#holes" transform="translate(17.2 318.8) rotate(-33.3)"/>
+<use href="#holes" transform="translate(27.0 312.1) rotate(-35.3)"/>
+<use href="#holes" transform="translate(36.8 304.9) rotate(-37.3)"/>
+<use href="#holes" transform="translate(46.2 297.5) rotate(-39.1)"/>
+<use href="#holes" transform="translate(55.2 289.9) rotate(-40.7)"/>
+<use href="#holes" transform="translate(64.3 282.0) rotate(-42.2)"/>
+<use href="#holes" transform="translate(73.0 273.8) rotate(-43.6)"/>
+<use href="#holes" transform="translate(81.6 265.4) rotate(-44.9)"/>
+<use href="#holes" transform="translate(90.2 256.7) rotate(-46.0)"/>
+<use href="#holes" transform="translate(98.4 248.0) rotate(-47.0)"/>
+<use href="#holes" transform="translate(106.5 239.2) rotate(-47.9)"/>
+<use href="#holes" transform="translate(114.5 230.2) rotate(-48.6)"/>
+<use href="#holes" transform="translate(122.3 221.3) rotate(-49.2)"/>
+<use href="#holes" transform="translate(130.1 212.2) rotate(-49.6)"/>
+<use href="#holes" transform="translate(138.0 202.8) rotate(-50.0)"/>
+<use href="#holes" transform="translate(145.6 193.8) rotate(-50.1)"/>
+<use href="#holes" transform="translate(153.3 184.6) rotate(-50.1)"/>
+<use href="#holes" transform="translate(161.1 175.2) rotate(-50.0)"/>
+<use href="#holes" transform="translate(168.8 166.1) rotate(-49.7)"/>
+<use href="#holes" transform="translate(176.5 157.1) rotate(-49.2)"/>
+<use href="#holes" transform="translate(184.4 148.1) rotate(-48.4)"/>
+<use href="#holes" transform="translate(192.4 139.2) rotate(-47.5)"/>
+<use href="#holes" transform="translate(200.6 130.4) rotate(-46.2)"/>
+<use href="#holes" transform="translate(209.1 121.8) rotate(-44.7)"/>
+<use href="#holes" transform="translate(217.8 113.5) rotate(-42.8)"/>
+<use href="#holes" transform="translate(226.7 105.5) rotate(-40.5)"/>
+<use href="#holes" transform="translate(236.0 98.0) rotate(-37.7)"/>
+<use href="#holes" transform="translate(245.8 90.8) rotate(-34.4)"/>
+<use href="#holes" transform="translate(255.7 84.5) rotate(-30.6)"/>
+<use href="#holes" transform="translate(266.4 78.8) rotate(-26.0)"/>
+<use href="#holes" transform="translate(277.4 74.0) rotate(-20.9)"/>
+<use href="#holes" transform="translate(288.9 70.2) rotate(-15.3)"/>
+<use href="#holes" transform="translate(300.6 67.7) rotate(-9.3)"/>
+<use href="#holes" transform="translate(312.5 66.4) rotate(-3.3)"/>
+<use href="#holes" transform="translate(324.4 66.3) rotate(2.5)"/>
+<use href="#holes" transform="translate(336.4 67.4) rotate(8.1)"/>
+<use href="#holes" transform="translate(348.1 69.6) rotate(13.0)"/>
+<use href="#holes" transform="translate(359.7 72.8) rotate(17.5)"/>
+<use href="#holes" transform="translate(371.1 76.9) rotate(21.5)"/>
+<use href="#holes" transform="translate(382.1 81.6) rotate(24.9)"/>
+<use href="#holes" transform="translate(392.8 86.9) rotate(27.8)"/>
+<use href="#holes" transform="translate(403.3 92.8) rotate(30.4)"/>
+<use href="#holes" transform="translate(413.4 99.0) rotate(32.7)"/>
+<use href="#holes" transform="translate(423.5 105.6) rotate(32.9)"/>
+<use href="#holes" transform="translate(433.8 112.1) rotate(31.1)"/>
+<use href="#holes" transform="translate(444.1 118.0) rotate(29.1)"/>
+<use href="#holes" transform="translate(454.6 123.6) rotate(26.8)"/>
+<use href="#holes" transform="translate(465.6 128.8) rotate(24.2)"/>
+<use href="#holes" transform="translate(476.6 133.4) rotate(21.1)"/>
+<use href="#holes" transform="translate(487.9 137.4) rotate(17.4)"/>
+<use href="#holes" transform="translate(499.4 140.5) rotate(13.2)"/>
+<use href="#holes" transform="translate(511.3 142.8) rotate(8.2)"/>
+<use href="#holes" transform="translate(523.3 143.9) rotate(2.4)"/>
+<use href="#holes" transform="translate(535.3 143.7) rotate(-3.9)"/>
+<use href="#holes" transform="translate(547.1 142.2) rotate(-10.7)"/>
+<use href="#holes" transform="translate(558.7 139.3) rotate(-17.5)"/>
+<use href="#holes" transform="translate(569.9 135.0) rotate(-24.1)"/>
+<use href="#holes" transform="translate(580.6 129.5) rotate(-30.1)"/>
+<use href="#holes" transform="translate(590.7 123.0) rotate(-35.3)"/>
+<use href="#holes" transform="translate(600.2 115.7) rotate(-39.6)"/>
+<use href="#holes" transform="translate(609.2 107.7) rotate(-43.1)"/>
+<use href="#holes" transform="translate(617.7 99.3) rotate(-45.9)"/>
+<use href="#holes" transform="translate(625.8 90.6) rotate(-48.2)"/>
+<use href="#holes" transform="translate(633.8 81.3) rotate(-49.9)"/>
+<use href="#holes" transform="translate(641.3 72.2) rotate(-51.1)"/>
+<use href="#holes" transform="translate(648.9 62.7) rotate(-52.0)"/>
+<use href="#holes" transform="translate(656.1 53.3) rotate(-52.6)"/>
+<use href="#holes" transform="translate(663.4 43.7) rotate(-52.8)"/>
+<use href="#holes" transform="translate(670.7 34.1) rotate(-52.8)"/>
+<use href="#holes" transform="translate(677.9 24.6) rotate(-52.6)"/>
+<use href="#holes" transform="translate(685.3 15.1) rotate(-52.1)"/>
+<use href="#holes" transform="translate(692.7 5.7) rotate(-51.4)"/>
+<use href="#holes" transform="translate(700.2 -3.7) rotate(-50.5)"/>
+<use href="#holes" transform="translate(708.1 -12.9) rotate(-49.4)"/>
+<use href="#holes" transform="translate(715.9 -21.9) rotate(-48.1)"/>
+<use href="#holes" transform="translate(724.1 -30.8) rotate(-46.6)"/>
+<use href="#holes" transform="translate(732.3 -39.3) rotate(-45.0)"/>
+<use href="#holes" transform="translate(741.1 -47.7) rotate(-43.1)"/>
+<use href="#holes" transform="translate(750.0 -55.7) rotate(-41.0)"/>
+<use href="#holes" transform="translate(759.2 -63.5) rotate(-38.8)"/>
+<use href="#holes" transform="translate(768.6 -70.7) rotate(-36.5)"/>
+<use href="#holes" transform="translate(778.4 -77.6) rotate(-34.0)"/>
+<use href="#holes" transform="translate(788.6 -84.2) rotate(-31.4)"/>
+</mask></defs>
+<circle cx="367" cy="141" r="132" fill="#ff492b"/>
+<circle cx="367" cy="141" r="132" fill="url(#dots)"/>
+<rect width="660" height="220" fill="#191919" mask="url(#strip)"/></svg>
