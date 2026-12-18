@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="330" viewBox="0 0 730 330" font-family="Arial,sans-serif" fill="#222"><rect width="730" height="330" rx="18" fill="#faf6ee"/>
+<text x="28" y="38" font-weight="bold" font-size="21">Лишние места в залах · меньше лучше</text>
+<circle cx="30" cy="68" r="6" fill="#363635"/><text x="44" y="73" font-size="14">Первый подходящий зал</text>
+<rect x="80.0" y="223.66666666666666" width="60" height="51.333333333333336" rx="5" fill="#363635"/><text x="110.0" y="214.66666666666666" text-anchor="middle">1160</text>
+<rect x="300.0" y="172.33333333333331" width="60" height="102.66666666666667" rx="5" fill="#363635"/><text x="330.0" y="163.33333333333331" text-anchor="middle">2320</text>
+<rect x="520.0" y="121.0" width="60" height="154.0" rx="5" fill="#363635"/><text x="550.0" y="112.0" text-anchor="middle">3480</text>
+<circle cx="250" cy="68" r="6" fill="#ec4529"/><text x="264" y="73" font-size="14">Лучший из вариантов</text>
+<rect x="150.0" y="251.10344827586206" width="60" height="23.896551724137932" rx="5" fill="#ec4529"/><text x="180.0" y="242.10344827586206" text-anchor="middle">540</text>
+<rect x="370.0" y="227.20689655172413" width="60" height="47.793103448275865" rx="5" fill="#ec4529"/><text x="400.0" y="218.20689655172413" text-anchor="middle">1080</text>
+<rect x="590.0" y="203.31034482758622" width="60" height="71.6896551724138" rx="5" fill="#ec4529"/><text x="620.0" y="194.31034482758622" text-anchor="middle">1620</text>
+<text x="145" y="305" text-anchor="middle">18 показов</text>
+<text x="365" y="305" text-anchor="middle">36 показов</text>
+<text x="585" y="305" text-anchor="middle">54 показов</text>
+</svg>

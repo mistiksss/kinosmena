@@ -1,0 +1,5 @@
+n,halls,staff,ms,base_count,count,missing,percent,baseline,quality,saved,window,hours,shift,capacity,format,hall,operator,film,visitor,base_window,base_hours,base_shift,base_capacity,base_format,base_hall,base_operator,base_film,base_visitor,t1_ms,t2_ms,t3_ms,t4_ms,t5_ms,t6_ms,t7_ms,python,system
+18,3,3,1.588,18,18,0,100.0,1160,540,620,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.591,1.632,1.651,1.588,1.541,1.55,1.553,3.15.2,Windows
+36,3,3,3.527,36,36,0,100.0,2320,1080,1240,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3.532,3.532,3.495,3.511,3.561,3.527,3.515,3.15.2,Windows
+54,3,3,5.889,54,54,0,100.0,3480,1620,1860,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5.896,5.838,5.889,5.867,5.896,5.87,5.919,3.15.2,Windows
+18,3,1,1.304,10,10,8,55.56,760,440,320,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.313,1.311,1.296,1.348,1.304,1.3,1.294,3.15.2,Windows

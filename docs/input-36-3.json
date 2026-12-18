@@ -1,0 +1,488 @@
+{
+  "halls": {
+    "1": {
+      "opens": 600,
+      "closes": 1200,
+      "enabled": 1,
+      "id": 1,
+      "capacity": 180,
+      "format": "DCP"
+    },
+    "2": {
+      "opens": 600,
+      "closes": 1200,
+      "enabled": 1,
+      "id": 2,
+      "capacity": 100,
+      "format": "DCP"
+    },
+    "3": {
+      "opens": 600,
+      "closes": 1200,
+      "enabled": 1,
+      "id": 3,
+      "capacity": 50,
+      "format": "DCP"
+    }
+  },
+  "staff": {
+    "1": {
+      "opens": 600,
+      "closes": 1200,
+      "enabled": 1,
+      "id": 1
+    },
+    "2": {
+      "opens": 600,
+      "closes": 1200,
+      "enabled": 1,
+      "id": 2
+    },
+    "3": {
+      "opens": 600,
+      "closes": 1200,
+      "enabled": 1,
+      "id": 3
+    }
+  },
+  "films": {
+    "1": {
+      "id": 1,
+      "format": "DCP"
+    },
+    "2": {
+      "id": 2,
+      "format": "DCP"
+    },
+    "3": {
+      "id": 3,
+      "format": "DCP"
+    },
+    "4": {
+      "id": 4,
+      "format": "DCP"
+    },
+    "5": {
+      "id": 5,
+      "format": "DCP"
+    },
+    "6": {
+      "id": 6,
+      "format": "DCP"
+    },
+    "7": {
+      "id": 7,
+      "format": "DCP"
+    },
+    "8": {
+      "id": 8,
+      "format": "DCP"
+    },
+    "9": {
+      "id": 9,
+      "format": "DCP"
+    },
+    "10": {
+      "id": 10,
+      "format": "DCP"
+    }
+  },
+  "shows": [
+    {
+      "id": 1,
+      "film": 1,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 2,
+      "film": 2,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 3,
+      "film": 3,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 4,
+      "film": 4,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 5,
+      "film": 5,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 6,
+      "film": 6,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 7,
+      "film": 7,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 8,
+      "film": 8,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 9,
+      "film": 9,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 10,
+      "film": 10,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 11,
+      "film": 1,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 12,
+      "film": 2,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 13,
+      "film": 3,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 14,
+      "film": 4,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 15,
+      "film": 5,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 16,
+      "film": 6,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 17,
+      "film": 7,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 18,
+      "film": 8,
+      "day": "2027-06-18",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 19,
+      "film": 9,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 20,
+      "film": 10,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 21,
+      "film": 1,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 22,
+      "film": 2,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 23,
+      "film": 3,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 24,
+      "film": 4,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 120,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 25,
+      "film": 5,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 26,
+      "film": 6,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 27,
+      "film": 7,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 28,
+      "film": 8,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 29,
+      "film": 9,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 30,
+      "film": 10,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 80,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 31,
+      "film": 1,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 32,
+      "film": 2,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 33,
+      "film": 3,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 34,
+      "film": 4,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 35,
+      "film": 5,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    },
+    {
+      "id": 36,
+      "film": 6,
+      "day": "2027-06-19",
+      "duration": 60,
+      "opens": 600,
+      "closes": 1200,
+      "seats": 40,
+      "taken": 0,
+      "status": "draft"
+    }
+  ]
+}

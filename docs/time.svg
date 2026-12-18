@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="330" viewBox="0 0 730 330" font-family="Arial,sans-serif" fill="#222"><rect width="730" height="330" rx="18" fill="#faf6ee"/>
+<text x="28" y="38" font-weight="bold" font-size="21">Время построения расписания, мс</text>
+<circle cx="30" cy="68" r="6" fill="#ec4529"/><text x="44" y="73" font-size="14">Медиана семи запусков</text>
+<rect x="115.0" y="233.47308541348275" width="60" height="41.526914586517236" rx="5" fill="#ec4529"/><text x="145.0" y="224.47308541348275" text-anchor="middle">1.588</text>
+<rect x="335.0" y="182.76736287994567" width="60" height="92.23263712005433" rx="5" fill="#ec4529"/><text x="365.0" y="173.76736287994567" text-anchor="middle">3.527</text>
+<rect x="555.0" y="121.0" width="60" height="154.0" rx="5" fill="#ec4529"/><text x="585.0" y="112.0" text-anchor="middle">5.889</text>
+<text x="145" y="305" text-anchor="middle">18 показов</text>
+<text x="365" y="305" text-anchor="middle">36 показов</text>
+<text x="585" y="305" text-anchor="middle">54 показов</text>
+</svg>

@@ -1,0 +1,22 @@
+OpenCode 1.19.6 · opencode/deepseek-v4.1-flash-free
+..127.0.0.1 - - [18/Dec/2026 21:03:02] "POST /api/preview HTTP/1.1" 401 -
+127.0.0.1 - - [18/Dec/2026 21:03:02] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 21:03:02] "POST /api/save HTTP/1.1" 403 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/save HTTP/1.1" 403 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/book HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/book HTTP/1.1" 409 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/book HTTP/1.1" 401 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/preview HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 21:03:03] "POST /api/book HTTP/1.1" 403 -
+.......
+----------------------------------------------------------------------
+Ran 9 tests in 1.944s
+
+OK
+Schedule filters OK
+Установлены модули OpenCode / DeepSeek
+http://127.0.0.1:8965
+127.0.0.1 - - [18/Dec/2026 21:03:05] "GET /api/state HTTP/1.1" 200 -
