@@ -27,7 +27,7 @@ verified() {
     [[ -f "$archive" ]] && [[ $(openssl dgst -sha512 -binary "$archive" | openssl base64 -A) == "$expected" ]]
 }
 if ! verified; then
-    curl -fLsS --max-time 240 --retry 2 "https://registry.npmjs.org/$pkg/-/$pkg-$version.tgz" -o "$archive"
+    curl -fLsS --http1.1 --max-time 240 --retry 2 "https://registry.npmjs.org/$pkg/-/$pkg-$version.tgz" -o "$archive"
     verified || { echo 'Ошибка SHA-512'; exit 1; }
 fi
 tar -xzf "$archive" -C "$work" package/bin/opencode

@@ -331,8 +331,10 @@ async function loggedIn(mode, p) {
   pending = null;
 }
 function fail(e) {
-  if (modal.open) $("#error").textContent = e.message;
-  else toast(e.message);
+  if (modal.open) {
+    $("#error").textContent = e.message;
+    $("#error").scrollIntoView({ block: "nearest" });
+  } else toast(e.message);
 }
 document.addEventListener("click", async (e) => {
   const target = e.target.closest("[data-a]");
